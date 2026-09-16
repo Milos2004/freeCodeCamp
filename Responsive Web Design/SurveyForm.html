@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Survey Form</title>
+  </head>
+
+  <body>
+    <h1 id="title">freeCodeCamp SurveyForm</h1>
+    <p id="description">Thank you for taking the time to help us improve the platform</p>
+    <form id="survey-form">
+      <fieldset>
+      <legend>Bio</legend>
+      <label for="name" id="name-label">Name:</label>
+      <input required type="text" id="name" placeholder="Enter your name">
+      <br>
+      <label for="email" id="email-label">Email:</label>
+      <input required type="email" id="email" placeholder="Enter your email" minlength="4" maxlength="64">
+      <br>
+      <label for="number" id="number-label">Age(optional)</label>
+      <input type="number" min="1" max="101" id="number" placeholder="age">
+      <p>Which option best describes your current role?</p>
+      <select id="dropdown">
+        <option selected disabled>Select your current role</option>
+        <option>Student</option>
+        <option>Full Time Job</option>
+        <option>Full Time Learner</option>
+        <option>Prefer not to say</option>
+        <option>Other</option>
+      </select>
+      </fieldset>
+      <fieldset>
+        <legend>Impressions</legend>
+        <p>Would you recommend freeCodeCamp to a friend?</p>
+        <input type="radio" name="radio" id="radio_def" value="radio_def">
+        <label for="radio_def">Definitely</label>
+        <input type="radio" name="radio" id="radio_m" value="radio_m">
+        <label for="radio_m">Maybe</label>
+        <input type="radio" name="radio" id="radio_ns" value="radio_ns">
+        <label for="radio_ns">Not sure</label>
+        <p>What would you like to see improved?</p>
+        <label>
+        <input type="checkbox" name="checkbox" value="front-end">Front-end Projects
+        </label>
+        <label>
+        <input type="checkbox" name="checkbox" value="videos">Videos
+        </label>
+        <label>
+        <input type="checkbox" name="checkbox" value="back-end">Back-end Projects
+        </label>
+        <label>
+        <input type="checkbox" name="checkbox" value="data">Data Visualization
+        </label>
+        <p>Any comments or suggestions?</p>
+        <textarea cols="30" rows="5" placeholder="Enter your comment here..."></textarea>
+        <br>
+        <button type="submit" id="submit">Submit</button>
+      </fieldset>
+    </form>
+  </body>
+</html>
