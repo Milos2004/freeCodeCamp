@@ -1,0 +1,78 @@
+body {
+  background-color: #D6C7D8;
+}
+
+#playing-cards {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.card {
+  background-color: #fff;
+  box-shadow: 2px 2px 1px rgba(0, 0, 0, 0.25);
+  width: 200px;
+  height: 300px;
+  border: 1px solid black;
+  border-radius: 10px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  
+}
+
+.left {
+  display: flex;
+  flex-direction: column;
+  align-self: flex-start;
+}
+
+.middle {
+  display: flex;
+  flex-direction: column;
+  align-self: center;
+}
+
+.right {
+  display: flex;
+  flex-direction: column;
+  align-self: flex-end;
+}
+
+p {
+  align-self: center;
+  font-weight: bold;
+  font-size: 2rem;
+  margin: 0;
+  padding: 0;
+}
+
+.left > p {
+  margin-left: 5px;
+}
+
+.middle > p {
+  font-size: 4rem;
+}
+
+.right > p {
+  margin-right: 5px;
+  transform: rotate(-180deg)
+}
+
+.red {
+  color: red;
+}
+
+.overflow {
+  margin-top: -40px;
+}
+
+.l-overflow {
+  margin-top: -6px;
+}
+
+.upside-down > p:last-child {
+  transform: rotate(180deg);
+}
